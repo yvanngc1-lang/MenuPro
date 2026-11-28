@@ -1,0 +1,136 @@
+{
+  "restaurant": {
+    "name": "MenuPro Kitchen",
+    "tagline": "Seasonal plates, cooked to order",
+    "currency": "USD",
+    "hours": "Tue-Sun, 17:00-23:00",
+    "address": "18 Harbour Lane"
+  },
+  "updatedAt": "2026-11-28T12:00:00.000Z",
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Starters",
+      "description": "Small plates made for sharing",
+      "items": [
+        {
+          "id": "charred-bread",
+          "name": "Charred Sourdough",
+          "description": "Wood-fired sourdough, whipped brown butter, sea salt.",
+          "price": 7.5,
+          "tags": ["vegetarian"],
+          "available": true
+        },
+        {
+          "id": "tomato-salad",
+          "name": "Heirloom Tomato Salad",
+          "description": "Late-summer tomatoes, basil oil, aged ricotta, cracked pepper.",
+          "price": 12,
+          "tags": ["vegetarian", "gluten-free"],
+          "available": true
+        },
+        {
+          "id": "crispy-squid",
+          "name": "Crispy Squid",
+          "description": "Lightly battered squid, smoked paprika aioli, lemon.",
+          "price": 14,
+          "tags": ["spicy"],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "name": "Mains",
+      "description": "Wood-fired and slow-cooked plates",
+      "items": [
+        {
+          "id": "harbour-fish",
+          "name": "Line-Caught Fish",
+          "description": "Daily catch, fennel, salsa verde, crushed potatoes.",
+          "price": 29,
+          "tags": ["gluten-free"],
+          "available": true
+        },
+        {
+          "id": "wild-mushroom-risotto",
+          "name": "Wild Mushroom Risotto",
+          "description": "Carnaroli rice, forest mushrooms, aged parmesan, thyme.",
+          "price": 24,
+          "tags": ["vegetarian", "gluten-free"],
+          "available": true
+        },
+        {
+          "id": "flat-iron-steak",
+          "name": "Flat Iron Steak",
+          "description": "Dry-aged beef, bone marrow butter, charred shallot.",
+          "price": 34,
+          "tags": ["gluten-free"],
+          "available": true
+        },
+        {
+          "id": "harissa-cauliflower",
+          "name": "Harissa Cauliflower",
+          "description": "Roasted whole cauliflower, harissa, tahini, pomegranate.",
+          "price": 21,
+          "tags": ["vegetarian", "vegan", "spicy", "gluten-free"],
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "description": "Sweet finishes from the pastry bench",
+      "items": [
+        {
+          "id": "burnt-basque",
+          "name": "Burnt Basque Cheesecake",
+          "description": "Caramelised top, vanilla bean cream.",
+          "price": 11,
+          "tags": ["vegetarian", "gluten-free"],
+          "available": true
+        },
+        {
+          "id": "dark-chocolate-tart",
+          "name": "Dark Chocolate Tart",
+          "description": "70% chocolate, espresso salt, crème fraîche.",
+          "price": 12,
+          "tags": ["vegetarian"],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "description": "Low-intervention wine, beer and soft drinks",
+      "items": [
+        {
+          "id": "house-red",
+          "name": "House Red (glass)",
+          "description": "Carignan blend, bright fruit, peppery finish.",
+          "price": 9,
+          "tags": ["vegan", "gluten-free"],
+          "available": true
+        },
+        {
+          "id": "citrus-soda",
+          "name": "House Citrus Soda",
+          "description": "Blood orange, rosemary, soda water.",
+          "price": 5,
+          "tags": ["vegan", "gluten-free"],
+          "available": true
+        },
+        {
+          "id": "espresso",
+          "name": "Double Espresso",
+          "description": "Single-origin Ethiopian, pulled to order.",
+          "price": 4,
+          "tags": ["vegan", "gluten-free"],
+          "available": true
+        }
+      ]
+    }
+  ]
+}

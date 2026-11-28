@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MenuPro — MenuPro Kitchen</title>
+    <meta name="description" content="MenuPro digital menu: seasonal plates, cooked to order." />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__inner">
+        <p class="brand">MenuPro</p>
+        <h1 id="restaurant-name">MenuPro Kitchen</h1>
+        <p class="tagline" id="restaurant-tagline">Seasonal plates, cooked to order</p>
+        <p class="meta" id="restaurant-meta"></p>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="controls" aria-label="Menu filters">
+        <label class="search">
+          <span class="search__label">Search the menu</span>
+          <input id="search" type="search" placeholder="Try “risotto” or “vegan”" autocomplete="off" />
+        </label>
+        <nav class="categories" id="category-nav" aria-label="Menu categories"></nav>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+      </section>
+
+      <div id="menu" class="menu">
+        <p class="loading">Loading the menu…</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>MenuPro · <span id="updated-at"></span></p>
+      <p><a href="/api/menu">View the menu API</a></p>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
